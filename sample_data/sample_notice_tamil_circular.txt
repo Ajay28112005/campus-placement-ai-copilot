@@ -1,0 +1,9 @@
+SAMPLE circular (demo data only). மாதிரி சுற்றறிக்கை.
+Company: Kaveri Soft. Role: Full Stack Developer Intern.
+Location: Coimbatore, hybrid. Duration: 3 months internship.
+Eligible batches: 2027 batch students. Minimum CGPA 6.5. No active backlogs.
+Skills required: React, JavaScript, Node.js, and MySQL.
+Stipend: Rs 15,000 per month.
+மாணவர்கள் விண்ணப்பிக்க கடைசி தேதி 20 ஜனவரி 2027.
+Interview venue: Placement cell seminar hall, main block.
+Selection process: resume screening, coding test, technical interview.

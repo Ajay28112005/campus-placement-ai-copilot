@@ -1,0 +1,9 @@
+services:
+  copilot:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - copilot-data:/app/data
+volumes:
+  copilot-data:

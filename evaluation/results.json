@@ -1,0 +1,545 @@
+{
+  "summary": {
+    "total_questions": 24,
+    "answerable_questions": 22,
+    "answer_found_rate_pct": 100.0,
+    "citation_accuracy_pct": 100.0,
+    "unanswerable_questions": 2,
+    "not_found_accuracy_pct": 100.0,
+    "overall_pass_rate_pct": 100.0
+  },
+  "rows": [
+    {
+      "question": "What is the minimum CGPA for ExampleTech?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Minimum CGPA 6.0. Company: ExampleTech.",
+      "citations": [
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.425
+        },
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.265
+        },
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.257
+        }
+      ]
+    },
+    {
+      "question": "Which batch is eligible for the ExampleTech AI Engineer Intern role?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Eligible batches: 2027 batch only. Role: AI Engineer Intern. Company: ExampleTech.",
+      "citations": [
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.475
+        },
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.28
+        },
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.167
+        }
+      ]
+    },
+    {
+      "question": "What stipend does ExampleTech pay per month?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Stipend: Rs 25,000 per month. Company: ExampleTech.",
+      "citations": [
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.296
+        },
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.222
+        },
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.141
+        }
+      ]
+    },
+    {
+      "question": "Where is the ExampleTech internship located?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Location: Chennai, work from office. Company: ExampleTech. Duration: 6 months internship with possible full-time convers",
+      "citations": [
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.348
+        },
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.229
+        },
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.113
+        }
+      ]
+    },
+    {
+      "question": "What skills are required for ExampleTech?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Skills required: Python, REST APIs, SQL, Git, and basic machine learning. Company: ExampleTech.",
+      "citations": [
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.425
+        },
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.265
+        },
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.257
+        }
+      ]
+    },
+    {
+      "question": "What are the selection rounds for ExampleTech?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Selection process: aptitude test, coding round, technical interview, HR interview. Company: ExampleTech.",
+      "citations": [
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.343
+        },
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.211
+        },
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.204
+        }
+      ]
+    },
+    {
+      "question": "By when should I apply to ExampleTech?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Apply by 30 December 2026 through the placement portal. Company: ExampleTech.",
+      "citations": [
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.272
+        },
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.18
+        }
+      ]
+    },
+    {
+      "question": "Are active backlogs allowed for ExampleTech?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "No active backlogs. Company: ExampleTech.",
+      "citations": [
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.333
+        },
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.222
+        },
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.212
+        }
+      ]
+    },
+    {
+      "question": "What is the minimum CGPA for DataWorks India?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Minimum CGPA 7.0. Company: DataWorks India. Location: Remote, India.",
+      "citations": [
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.486
+        },
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.202
+        },
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.198
+        }
+      ]
+    },
+    {
+      "question": "Which batches can apply to DataWorks?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Eligible batches: 2026 and 2027 batches. Last date to apply: 15 January 2027. Company: DataWorks India.",
+      "citations": [
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.356
+        },
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.164
+        },
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.07
+        }
+      ]
+    },
+    {
+      "question": "What salary does DataWorks offer?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Salary: Rs 6,00,000 per year CTC. Company: DataWorks India.",
+      "citations": [
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.262
+        }
+      ]
+    },
+    {
+      "question": "Is the DataWorks Python Developer job remote?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Role: Python Developer (Fresher). Company: DataWorks India. Location: Remote, India.",
+      "citations": [
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.416
+        },
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.094
+        },
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.091
+        }
+      ]
+    },
+    {
+      "question": "How many active backlogs are allowed at DataWorks?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Maximum 1 active backlog allowed. Company: DataWorks India.",
+      "citations": [
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.264
+        },
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.158
+        },
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.153
+        }
+      ]
+    },
+    {
+      "question": "What skills does DataWorks require?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Skills required: Python, FastAPI, PostgreSQL, Docker, and unit testing with pytest. Company: DataWorks India.",
+      "citations": [
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.243
+        },
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.107
+        },
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.104
+        }
+      ]
+    },
+    {
+      "question": "What is the last date to apply to DataWorks?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Last date to apply: 15 January 2027. Company: DataWorks India.",
+      "citations": [
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.463
+        },
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.113
+        }
+      ]
+    },
+    {
+      "question": "What certificate must final-year students submit for DataWorks?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Note: Final-year students must submit a bonafide certificate from the college. Company: DataWorks India. Salary: Rs 6,00",
+      "citations": [
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.551
+        },
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.068
+        }
+      ]
+    },
+    {
+      "question": "What is the minimum CGPA for Kaveri Soft?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Minimum CGPA 6.5. Company: Kaveri Soft.",
+      "citations": [
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.469
+        },
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.198
+        },
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.196
+        }
+      ]
+    },
+    {
+      "question": "Where is the Kaveri Soft internship?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Location: Coimbatore, hybrid. Company: Kaveri Soft. Duration: 3 months internship.",
+      "citations": [
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.474
+        },
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.207
+        },
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.097
+        }
+      ]
+    },
+    {
+      "question": "What stipend does Kaveri Soft pay?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Stipend: Rs 15,000 per month. Company: Kaveri Soft.",
+      "citations": [
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.283
+        },
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.093
+        },
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.088
+        }
+      ]
+    },
+    {
+      "question": "Which skills are needed for the Full Stack Developer Intern role?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Role: Full Stack Developer Intern. Skills required: React, JavaScript, Node.js, and MySQL.",
+      "citations": [
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.424
+        },
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.271
+        },
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.268
+        }
+      ]
+    },
+    {
+      "question": "Where is the Kaveri Soft interview venue?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Interview venue: Placement cell seminar hall, main block. Location: Coimbatore, hybrid. Company: Kaveri Soft.",
+      "citations": [
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.501
+        },
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.174
+        },
+        {
+          "doc": "sample_notice_dataworks.txt",
+          "page": 1,
+          "score": 0.161
+        }
+      ]
+    },
+    {
+      "question": "How long is the Kaveri Soft internship duration?",
+      "type": "answerable",
+      "keywords_ok": true,
+      "citation_ok": true,
+      "passed": true,
+      "answer": "Duration: 3 months internship. Company: Kaveri Soft.",
+      "citations": [
+        {
+          "doc": "sample_notice_tamil_circular.txt",
+          "page": 1,
+          "score": 0.411
+        },
+        {
+          "doc": "sample_notice_exampletech.txt",
+          "page": 1,
+          "score": 0.193
+        }
+      ]
+    },
+    {
+      "question": "What is the hostel fee for first year students?",
+      "type": "unanswerable",
+      "passed": true,
+      "answer": "Indha kelvi-ku document-la answer kedakala. Vera notice upload pannunga, illa kelvi-a maathi kelunga. (No answer found i"
+    },
+    {
+      "question": "When is the semester examination timetable released?",
+      "type": "unanswerable",
+      "passed": true,
+      "answer": "Indha kelvi-ku document-la answer kedakala. Vera notice upload pannunga, illa kelvi-a maathi kelunga. (No answer found i"
+    }
+  ]
+}

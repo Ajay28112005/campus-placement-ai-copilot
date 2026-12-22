@@ -1,0 +1,9 @@
+SAMPLE placement notice (demo data only - replace with a real college circular).
+Company: ExampleTech. Role: AI Engineer Intern.
+Location: Chennai, work from office. Duration: 6 months internship with possible full-time conversion.
+Eligible batches: 2027 batch only. Minimum CGPA 6.0. No active backlogs.
+Skills required: Python, REST APIs, SQL, Git, and basic machine learning.
+Stipend: Rs 25,000 per month.
+Selection process: aptitude test, coding round, technical interview, HR interview.
+Apply by 30 December 2026 through the placement portal.
+Documents to carry: resume, college ID card, and latest marksheet.

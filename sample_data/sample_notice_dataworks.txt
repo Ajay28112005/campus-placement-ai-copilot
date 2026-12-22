@@ -1,0 +1,9 @@
+SAMPLE placement notice (demo data only - replace with a real college circular).
+Company: DataWorks India. Role: Python Developer (Fresher).
+Location: Remote, India. Employment type: full-time.
+Eligible batches: 2026 and 2027 batches. Minimum CGPA 7.0. Maximum 1 active backlog allowed.
+Skills required: Python, FastAPI, PostgreSQL, Docker, and unit testing with pytest.
+Salary: Rs 6,00,000 per year CTC.
+Selection process: online coding assessment, technical interview, manager round.
+Last date to apply: 15 January 2027.
+Note: Final-year students must submit a bonafide certificate from the college.
